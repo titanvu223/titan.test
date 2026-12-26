@@ -424,9 +424,10 @@
 
     .payment-modal {
       background: var(--bg-card); border: 1px solid var(--border-strong);
-      border-radius: 16px; width: 100%; max-width: 440px;
+      border-radius: 16px; width: 100%; max-width: 480px;
       box-shadow: var(--shadow-lg); position: relative;
       overflow: hidden; animation: slideUp 0.35s ease;
+      max-height: 95vh; overflow-y: auto;
     }
     @keyframes slideUp {
       from { opacity: 0; transform: translateY(24px) scale(0.97); }
@@ -453,51 +454,53 @@
     .pm-body { padding: 18px 22px 22px; text-align: center; position: relative; z-index: 1; }
 
     .pm-qr-wrap {
-      background: #fff; border: 2px solid var(--border-strong);
-      border-radius: 12px; padding: 14px; display: inline-block;
-      margin-bottom: 16px; box-shadow: 0 6px 18px rgba(43, 33, 24, 0.1);
+      background: #fff; border: 2.5px solid var(--gold);
+      border-radius: 14px; padding: 16px; display: inline-block;
+      margin-bottom: 18px; box-shadow: 0 8px 24px rgba(43, 33, 24, 0.12);
     }
     .pm-qr {
-      width: 240px; height: 240px; object-fit: contain;
+      width: 280px; height: 280px; object-fit: contain;
       display: block; border-radius: 6px;
     }
 
     .pm-amount {
-      font-size: 1.75rem; font-weight: 700; color: var(--red-seal);
-      margin-bottom: 8px; letter-spacing: 0.5px;
+      font-size: 2rem; font-weight: 700; color: var(--red-seal);
+      margin-bottom: 8px; letter-spacing: 1px;
     }
-    .pm-amount span { font-size: 1rem; font-weight: 500; color: var(--ink-sub); }
+    .pm-amount span { font-size: 1.1rem; font-weight: 500; color: var(--ink-sub); }
 
     .pm-bank {
       font-family: 'Be Vietnam Pro', sans-serif;
-      font-size: 0.88rem; color: var(--ink-sub); margin-bottom: 10px;
+      font-size: 1rem; color: var(--ink-sub); margin-bottom: 12px;
+      font-weight: 600;
     }
     .pm-account-row {
       display: flex; align-items: center; justify-content: center;
-      gap: 10px; background: var(--bg-soft); border: 1.5px solid var(--border-strong);
-      border-radius: 10px; padding: 12px 16px; margin-bottom: 14px;
+      flex-wrap: wrap; gap: 12px; background: var(--bg-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 12px; padding: 14px 18px; margin-bottom: 14px;
     }
     .pm-account {
       font-family: 'Be Vietnam Pro', sans-serif;
-      font-size: 1.2rem; font-weight: 700; color: var(--ink-main);
-      letter-spacing: 1px;
+      font-size: 1.45rem; font-weight: 700; color: var(--ink-main);
+      letter-spacing: 1.5px;
     }
     .copy-btn {
       font-family: 'Be Vietnam Pro', sans-serif;
-      font-size: 0.85rem; font-weight: 600; color: #fff;
+      font-size: 0.95rem; font-weight: 600; color: #fff;
       background: var(--red-seal); border: none;
-      border-radius: 7px; padding: 7px 14px; cursor: pointer;
-      transition: all 0.2s; box-shadow: 0 2px 8px rgba(140, 35, 24, 0.2);
+      border-radius: 8px; padding: 10px 18px; cursor: pointer;
+      transition: all 0.2s; box-shadow: 0 3px 10px rgba(140, 35, 24, 0.25);
     }
     .copy-btn:hover { background: var(--red-seal-hover); transform: translateY(-1px); }
     .copy-btn.copied { background: #2d6a4f; box-shadow: none; }
 
     .pm-note {
       font-family: 'Be Vietnam Pro', sans-serif;
-      font-size: 0.8rem; color: var(--ink-muted); margin-bottom: 14px;
-      line-height: 1.5;
+      font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 14px;
+      line-height: 1.55;
     }
-    .pm-note strong { color: var(--ink-sub); }
+    .pm-note strong { color: var(--ink-main); font-size: 1rem; font-weight: 700; }
 
     .countdown-bar {
       height: 5px; background: var(--border); border-radius: 99px;
@@ -553,7 +556,9 @@
       .profile-grid { grid-template-columns: repeat(2, 1fr); }
       .hexagram-box { flex-direction: column; text-align: center; }
       .reading-block p, .story-body { text-align: left; }
-      .pm-qr { width: 210px; height: 210px; }
+      .pm-qr { width: 240px; height: 240px; }
+      .pm-account { font-size: 1.25rem; }
+      .pm-amount { font-size: 1.7rem; }
       .unlock-card { flex-direction: column; align-items: flex-start; gap: 8px; }
     }
   </style>
